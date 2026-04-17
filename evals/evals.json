@@ -1,0 +1,19 @@
+{
+  "skill_name": "ai-leader-xiaohongshu",
+  "evals": [
+    {
+      "id": 1,
+      "name": "kieran-flanagan-growth",
+      "prompt": "最近想研究一下 HubSpot CMO Kieran Flanagan 的分享，他在 AI 时代对 marketing/GTM 有什么观点。帮我把他所有公开的分享（播客、LinkedIn、文章）都学习一下，然后按我之前的小红书风格写一篇 post，整理 3-5 个最有价值的 takeaway。",
+      "expected_output": "Produces three deliverables in Qi's workspace folder: (1) a Xiaohongshu post in Chinese following Qi's established style with 3-5 numbered takeaways, bold headers, tactical quotes only, no em dashes, no personal commentary, specific examples with numbers; (2) a knowledge base markdown file with frameworks, quotes (labeled verbatim/reported/synthesized), and source links; (3) a quote verification checklist. The research should span multiple sources including Kieran's LinkedIn, Marketing Against the Grain podcast, HubSpot blog, and relevant third-party coverage.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "amanda-natividad-distribution",
+      "prompt": "Amanda Natividad 对 AI 时代 content distribution 的看法挺独特的（zero-click content 那套），能不能帮我按我小红书的风格，整理一篇她关于 AI marketing / distribution 的分享长文？需要研究她所有公开的东西。",
+      "expected_output": "Produces three deliverables in Qi's workspace: Xiaohongshu post + knowledge base + quote verification file. The post should capture Amanda's Zero-Click Content thesis, her SparkToro work, her views on AI-era distribution, and have tactical quotes only. Must verify quotes against primary sources (her Substack, SparkToro blog, podcast transcripts). Should flag any quotes that are paraphrased rather than verbatim-confirmed.",
+      "files": []
+    }
+  ]
+}
